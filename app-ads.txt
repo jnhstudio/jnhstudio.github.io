@@ -1,7 +1,7 @@
 # app-ads.txt for Jnhstudio
 # Official IAB Tech Lab Authorized Sellers for Apps file for Google AdMob
-# Replace "pub-0000000000000000" below with your own AdMob Publisher ID if you haven't yet.
+# Replace "pub-5977948905191833" below with your own AdMob Publisher ID if you haven't yet.
 # Where to find it: AdMob Console > Settings > Account Information > Publisher ID
 # Deploy this file at the root of your developer website: https://jnhstudio.github.io/app-ads.txt
 
-google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+google.com, pub-5977948905191833, DIRECT, f08c47fec0942fa0
