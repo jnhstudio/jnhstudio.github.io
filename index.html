@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jnhstudio &ndash; Casual &amp; Educational Mobile Games</title>
+  <meta name="description" content="Jnhstudio creates lighthearted casual games and safe, engaging educational mobile apps for Android. Offline-friendly, no account required, and privacy focused.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://jnhstudio.github.io/">
+
+  <!-- OpenGraph & Social Metadata -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Jnhstudio">
+  <meta property="og:title" content="Jnhstudio &ndash; Casual &amp; Educational Mobile Games">
+  <meta property="og:description" content="Official developer website and support portal for Jnhstudio. Discover simple casual games and family-safe educational mobile titles on Google Play.">
+  <meta property="og:url" content="https://jnhstudio.github.io/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Jnhstudio &ndash; Casual &amp; Educational Mobile Games">
+  <meta name="twitter:description" content="Official developer website and support portal for Jnhstudio on Google Play.">
+
+  <!-- Inline SVG Favicon (no external file required) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d4ed8'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23ffffff' font-family='system-ui,sans-serif' font-size='34' font-weight='700'%3EJ%3C/text%3E%3C/svg%3E">
+
+  <!-- Structured Data (Schema.org Organization) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Jnhstudio",
+    "url": "https://jnhstudio.github.io/",
+    "email": "mailto:jnhstudio.sp@gmail.com",
+    "description": "Jnhstudio is an independent mobile game studio creating simple casual games and safe, practical educational games for Android."
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg-page: #f8fafc;
+      --bg-surface: #ffffff;
+      --bg-subtle: #f1f5f9;
+      --ink-primary: #0f172a;
+      --ink-secondary: #475569;
+      --ink-muted: #64748b;
+      --border: #e2e8f0;
+      --accent: #1d4ed8;
+      --accent-hover: #1e40af;
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --max-width: 1080px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--ink-primary);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background-color: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      min-height: 68px;
+    }
+
+    .brand {
+      font-size: 1.15rem;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      text-decoration: none;
+      color: var(--ink-primary);
+      white-space: nowrap;
+    }
+
+    .site-nav {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .site-nav a {
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--ink-secondary);
+      text-decoration: none;
+      transition: color 0.15s ease;
+      white-space: nowrap;
+    }
+
+    .site-nav a:hover,
+    .site-nav a:focus-visible {
+      color: var(--accent);
+    }
+
+    .header-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 9px 16px;
+      background-color: var(--ink-primary);
+      color: #ffffff;
+      font-size: 0.875rem;
+      font-weight: 600;
+      text-decoration: none;
+      border-radius: var(--radius-sm);
+      transition: background-color 0.15s ease;
+      white-space: nowrap;
+    }
+
+    .header-cta:hover,
+    .header-cta:focus-visible {
+      background-color: var(--accent);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 80px 0 64px;
+      background-color: var(--bg-surface);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-kicker {
+      margin: 0 0 14px;
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--accent);
+    }
+
+    .hero h1 {
+      margin: 0 0 20px;
+      max-width: 720px;
+      font-size: clamp(2rem, 4.2vw, 3.15rem);
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -0.03em;
+      color: var(--ink-primary);
+      text-wrap: balance;
+    }
+
+    .hero-lead {
+      margin: 0 0 32px;
+      max-width: 640px;
+      font-size: 1.075rem;
+      color: var(--ink-secondary);
+    }
+
+    .hero-actions {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary,
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 22px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      border-radius: var(--radius-sm);
+      text-decoration: none;
+      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover,
+    .btn-primary:focus-visible {
+      background-color: var(--accent-hover);
+    }
+
+    .btn-secondary {
+      background-color: var(--bg-surface);
+      color: var(--ink-primary);
+      border: 1px solid var(--border);
+    }
+
+    .btn-secondary:hover,
+    .btn-secondary:focus-visible {
+      border-color: #94a3b8;
+      background-color: var(--bg-page);
+    }
+
+    /* Sections */
+    .section {
+      padding: 68px 0;
+    }
+
+    .section-surface {
+      background-color: var(--bg-surface);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-header {
+      margin-bottom: 36px;
+      max-width: 660px;
+    }
+
+    .section-header h2 {
+      margin: 0 0 10px;
+      font-size: clamp(1.45rem, 2.5vw, 1.95rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--ink-primary);
+    }
+
+    .section-header p {
+      margin: 0;
+      color: var(--ink-secondary);
+      font-size: 0.98rem;
+    }
+
+    /* Studio Principles */
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 28px;
+    }
+
+    .pillar {
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+    }
+
+    .pillar-num {
+      display: block;
+      margin-bottom: 8px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--accent);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .pillar h3 {
+      margin: 0 0 8px;
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--ink-primary);
+    }
+
+    .pillar p {
+      margin: 0;
+      font-size: 0.94rem;
+      color: var(--ink-secondary);
+    }
+
+    /* Games Grid */
+    .games-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .game-card {
+      display: flex;
+      flex-direction: column;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      transition: border-color 0.15s ease, transform 0.15s ease;
+    }
+
+    .game-card:hover {
+      border-color: #cbd5e1;
+      transform: translateY(-2px);
+    }
+
+    .game-icon {
+      margin-bottom: 18px;
+    }
+
+    .game-meta {
+      margin: 0 0 6px;
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: var(--ink-muted);
+    }
+
+    .game-title {
+      margin: 0 0 10px;
+      font-size: 1.15rem;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      color: var(--ink-primary);
+    }
+
+    .game-desc {
+      margin: 0 0 22px;
+      font-size: 0.93rem;
+      color: var(--ink-secondary);
+      flex-grow: 1;
+    }
+
+    .game-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.84rem;
+    }
+
+    .game-note {
+      color: var(--ink-muted);
+    }
+
+    .text-link {
+      font-weight: 600;
+      color: var(--accent);
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .text-link:hover,
+    .text-link:focus-visible {
+      text-decoration: underline;
+    }
+
+    /* Support Section */
+    .support-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 1fr;
+      gap: 32px;
+      align-items: start;
+    }
+
+    .support-box {
+      background-color: var(--bg-page);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 26px;
+    }
+
+    .support-label {
+      margin: 0 0 6px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--ink-muted);
+    }
+
+    .support-email {
+      display: inline-block;
+      margin: 0 0 12px;
+      font-size: 1.12rem;
+      font-weight: 700;
+      color: var(--accent);
+      text-decoration: none;
+      word-break: break-all;
+    }
+
+    .support-email:hover,
+    .support-email:focus-visible {
+      text-decoration: underline;
+    }
+
+    .support-note {
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--ink-secondary);
+    }
+
+    .legal-links {
+      margin-top: 20px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    /* Footer */
+    .site-footer {
+      padding: 32px 0;
+      font-size: 0.875rem;
+      color: var(--ink-muted);
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .footer-nav {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .footer-nav a {
+      color: var(--ink-secondary);
+      text-decoration: none;
+    }
+
+    .footer-nav a:hover,
+    .footer-nav a:focus-visible {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+
+    /* Focus Ring for Accessibility */
+    a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+      border-radius: 4px;
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 900px) {
+      .pillars-grid,
+      .games-grid,
+      .support-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .container {
+        padding: 0 18px;
+      }
+
+      .header-inner {
+        padding: 12px 0;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+
+      .site-nav {
+        order: 3;
+        width: 100%;
+        gap: 16px;
+        padding-top: 10px;
+        border-top: 1px solid var(--border);
+      }
+
+      .hero {
+        padding: 52px 0 44px;
+      }
+
+      .section {
+        padding: 48px 0;
+      }
+
+      .btn-primary,
+      .btn-secondary {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">Jnhstudio</a>
+
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <a href="#games">Games</a>
+        <a href="#about">Our Approach</a>
+        <a href="#support">Support</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+      </nav>
+
+      <a href="privacy-policy.html" class="header-cta">Privacy Policy</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <p class="hero-kicker">Independent Mobile Game Studio &middot; Google Play</p>
+        <h1>Simple casual games and practical learning apps built for everyday play.</h1>
+        <p class="hero-lead">
+          Jnhstudio designs lightweight, family-safe entertainment and educational games for Android.
+          Every title is crafted to load fast, work smoothly offline, and store your progress locally
+          on your device without requiring an account.
+        </p>
+        <div class="hero-actions">
+          <a href="#games" class="btn-primary">Browse Our Games</a>
+          <a href="privacy-policy.html" class="btn-secondary">Read Privacy Policy</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Designed with respect for players and families</h2>
+          <p>
+            We focus on clear mechanics, meaningful educational moments, and transparent privacy practices.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <div class="pillar">
+            <span class="pillar-num">01</span>
+            <h3>Light &amp; Accessible Fun</h3>
+            <p>
+              Clean interfaces and intuitive rules make our casual titles easy to enjoy during a quick
+              break on both older and modern Android devices.
+            </p>
+          </div>
+          <div class="pillar">
+            <span class="pillar-num">02</span>
+            <h3>Helpful Educational Value</h3>
+            <p>
+              Our learning games encourage logical thinking, mental arithmetic, and vocabulary growth
+              in a calm, safe environment suitable for general audiences.
+            </p>
+          </div>
+          <div class="pillar">
+            <span class="pillar-num">03</span>
+            <h3>No Sign-Up Required</h3>
+            <p>
+              Start playing immediately. High scores and level progress stay locally on your device,
+              and ads are served transparently through Google AdMob.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="games" class="section section-surface">
+      <div class="container">
+        <div class="section-header">
+          <h2>Featured Titles</h2>
+          <p>
+            Explore our collection of casual and educational games available on Google Play.
+          </p>
+        </div>
+
+        <div class="games-grid">
+        <!-- START GAME CARD: Copy & paste this <article> block to add a new game -->
+        <article class="game-card">
+          <div class="game-icon">
+            <svg viewBox="0 0 48 48" width="44" height="44" fill="none" aria-hidden="true">
+                <rect width="48" height="48" rx="12" fill="#1d4ed8" fill-opacity="0.1"/>
+                <path d="M16 18h8M20 14v8M26 30h8M16 30l6 6M22 30l-6 6M26 18h8" stroke="#1d4ed8" stroke-width="2.5" stroke-linecap="round"/>
+              </svg>
+          </div>
+          <p class="game-meta">Educational · Mental Math &middot; Android</p>
+          <h3 class="game-title">Quick Math Sprint</h3>
+          <p class="game-desc">Sharpen arithmetic speed and focus through bite-sized daily challenges designed for students and lifelong learners. Plays smoothly offline with local high-score tracking.</p>
+          <div class="game-footer">
+            <span class="game-note">Offline Ready &middot; Local Scores</span>
+            <a class="text-link" href="https://play.google.com/store/apps/developer?id=Jnhstudio" target="_blank" rel="noopener noreferrer">
+              Google Play &rarr;
+            </a>
+          </div>
+        </article>
+        <!-- END GAME CARD -->
+
+        <!-- START GAME CARD: Copy & paste this <article> block to add a new game -->
+        <article class="game-card">
+          <div class="game-icon">
+            <svg viewBox="0 0 48 48" width="44" height="44" fill="none" aria-hidden="true">
+                <rect width="48" height="48" rx="12" fill="#0f766e" fill-opacity="0.1"/>
+                <rect x="13" y="13" width="9" height="9" rx="2" fill="#0f766e"/>
+                <rect x="26" y="13" width="9" height="9" rx="2" stroke="#0f766e" stroke-width="2.2"/>
+                <rect x="13" y="26" width="9" height="9" rx="2" stroke="#0f766e" stroke-width="2.2"/>
+                <rect x="26" y="26" width="9" height="9" rx="2" fill="#0f766e" fill-opacity="0.45"/>
+              </svg>
+          </div>
+          <p class="game-meta">Casual · Brain Teaser &middot; Android</p>
+          <h3 class="game-title">Block Zen Puzzle</h3>
+          <p class="game-desc">A calm, easy-to-pick-up geometric puzzle built for short relaxing breaks. No timers, no sign-up walls—just clear rows, beat your personal best, and unwind.</p>
+          <div class="game-footer">
+            <span class="game-note">Offline Ready &middot; Local Scores</span>
+            <a class="text-link" href="https://play.google.com/store/apps/developer?id=Jnhstudio" target="_blank" rel="noopener noreferrer">
+              Google Play &rarr;
+            </a>
+          </div>
+        </article>
+        <!-- END GAME CARD -->
+
+        <!-- START GAME CARD: Copy & paste this <article> block to add a new game -->
+        <article class="game-card">
+          <div class="game-icon">
+            <svg viewBox="0 0 48 48" width="44" height="44" fill="none" aria-hidden="true">
+                <rect width="48" height="48" rx="12" fill="#b45309" fill-opacity="0.1"/>
+                <path d="M15 33l5-18h2l5 18M16.8 27h8.4M29 22h5.5a2.5 2.5 0 0 1 0 5H29v-5Zm0 5h6a3 3 0 0 1 0 6H29v-6Z" stroke="#b45309" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+          </div>
+          <p class="game-meta">Educational · Vocabulary &middot; Android</p>
+          <h3 class="game-title">Word Craft Explorer</h3>
+          <p class="game-desc">Build English spelling and everyday vocabulary with family-friendly word boards, gentle hints, and progressive stages suitable for all ages.</p>
+          <div class="game-footer">
+            <span class="game-note">Offline Ready &middot; Local Scores</span>
+            <a class="text-link" href="https://play.google.com/store/apps/developer?id=Jnhstudio" target="_blank" rel="noopener noreferrer">
+              Google Play &rarr;
+            </a>
+          </div>
+        </article>
+        <!-- END GAME CARD -->
+        </div>
+      </div>
+    </section>
+
+    <section id="support" class="section">
+      <div class="container support-grid">
+        <div>
+          <div class="section-header" style="margin-bottom: 16px;">
+            <h2>Player Support &amp; Inquiries</h2>
+            <p>
+              Have feedback, spotted a bug, or have a question from a parent or educator? Reach out
+              to our team directly and include the game title and your Android device model for faster assistance.
+            </p>
+          </div>
+          <div class="legal-links">
+            <a class="text-link" href="privacy-policy.html">View Privacy Policy &rarr;</a>
+            <a class="text-link" href="app-ads.txt">View app-ads.txt &rarr;</a>
+          </div>
+        </div>
+
+        <div class="support-box">
+          <p class="support-label">Official Support Email</p>
+          <a class="support-email" href="mailto:jnhstudio.sp@gmail.com">jnhstudio.sp@gmail.com</a>
+          <p class="support-note">
+            We typically respond within 2 business days. Please note that because game high scores are
+            stored locally on your device, we cannot remotely recover uninstalled app data.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p style="margin: 0;">&copy; 2026 Jnhstudio. All rights reserved.</p>
+      <div class="footer-nav">
+        <a href="index.html">Home</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="app-ads.txt">app-ads.txt</a>
+        <a href="mailto:jnhstudio.sp@gmail.com">Contact</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
